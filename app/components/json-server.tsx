@@ -1,3 +1,6 @@
+// entrar dentro da pasta db e executar o comando:
+//npx json-server db.json --port 3001
+
 'use client';
 
 import { useState, useEffect } from 'react';
