@@ -1,0 +1,25 @@
+{
+  "alunos": [
+    {
+      "nome": "rian2",
+      "email": "rian@gmail.com",
+      "curso": "abc",
+      "idade": 12,
+      "id": "3ec6"
+    },
+    {
+      "id": "39e6",
+      "nome": "aaa",
+      "email": "aaa",
+      "curso": "22",
+      "idade": 22
+    },
+    {
+      "id": "297c",
+      "nome": "aaa",
+      "email": "22",
+      "curso": "aaa",
+      "idade": 22
+    }
+  ]
+}
